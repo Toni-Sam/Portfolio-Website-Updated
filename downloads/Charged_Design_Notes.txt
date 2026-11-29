@@ -1,0 +1,47 @@
+GAME NAME - CHARGED
+
+top down camera angle
+playercontroller
+low poly
+you're a foreman in a construction site, aim is to avoid a blackout
+you control workers (called "Connected")
+Players answers questions i.e easy mathematical question
+
+Tap on 3D UI
+Reset Button, Player will have like only 3 trys before they lose
+
+2 cameras - 
+Connectors - 2 Metres
+
+
+Fading Light as timer goes down - DONE
+Hints/Help in each level on what players are to do - DONE
+Add Intro & End Scenes - DONE
+Implement button click sound in Main Menu, Levels Scene - DONE
+Implement Level System, Player does not have access to level two and three without passing level 1 - DONE
+Connected Movement and Animations - DONE
+
+
+Feedback when players lose, container where user drag number tiles from blinks red - DONE
+- Splash Particles when tiles drop and when object gets to destination in Lv3 - DONE
+
+Lightening/Blast Effect when Connected get to other side of grid
+*- Trail when players drag tiles
+
+
+Duration - How long the particle system emits for not how long the effect will last (If its set to 1, particle
+is emitted for 1 second)
+
+Start Lifetime - How long each particle exists for after being emitted - Countdown Timer has soon as a particle
+starts emitting. It contribute to the total length of the vfx. If duration is 1 and Start Lifetime is 1,
+total duration will not be more than 2 seconds.
+
+To control length of particle effect, you use duration and start lifetime.
+
+Start Speed - Used for particles that move outwards or inwards. It is set to 0 for particles that
+you don't want to move at all and negative if you want the particles to move inwards.
+
+Start Delay - Delay before the system begins to emit particles. For vfx that doesn't loop, any part of the effect
+that doesn't start from the beginning must have a non-zero value here. 
+
+When using Burst, value of duration does not matter.
